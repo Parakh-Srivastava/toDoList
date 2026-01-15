@@ -1,0 +1,65 @@
+.todo-container {
+  max-width: 420px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #1e1e1e;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.todo-container form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.todo-container input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+}
+
+.todo-container button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 6px;
+  background-color: #4caf50;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.todo-container button:hover {
+  background-color: #43a047;
+}
+
+.todo-container ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.todo-container li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #2a2a2a;
+  padding: 10px 12px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.todo-container li button {
+  background-color: transparent;
+  color: #ff5252;
+  font-size: 16px;
+  padding: 0;
+}
+
+.todo-container li button:hover {
+  color: #ff1744;
+}
